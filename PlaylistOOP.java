@@ -1,4 +1,29 @@
- // Class Lagu: merepresentasikan satu lagu di playlist
+
+/*
+ * ==========================================
+ * DATA KELOMPOK 5
+ * ==========================================
+ *
+ * Mata Kuliah : Data Structures and Algorithm Analysis
+ * Kelas       : COSC6025036 - TCCA - LEC
+ *
+ * Anggota Kelompok:
+ * 1. ENDRANIO PALUPI
+ *    NIM: 2902851061
+ *
+ * 2. AZHA FABIAN FAIZARA
+ *    NIM: 2902838684
+ *
+ * 3. RIVALDO HARDIANTO WIBOWO
+ *    NIM: 2902871201
+ *
+ * 4. DINI SALSABILLA FEBRIKA PUTRI
+ *    NIM: 2902858370
+ *
+ * ==========================================
+ */
+
+// Class Lagu: merepresentasikan satu lagu di playlist
 class Lagu {
     // Atribut private (enkapsulasi)
     private String judul;
